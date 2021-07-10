@@ -11,5 +11,10 @@ Using Git BASH or Cygwin.
 In Cygwin `~/.ssh/config`. Note we are referencing the private key here. The public one is registered in user settings in Github.
 
     Host github.com
-        IdentityFile ~/.ssh/id_ed25519
+    User git
+    Hostname ssh.github.com
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_ed25519
+    Port 443
+
 
